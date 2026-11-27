@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#172024" />
+  <meta name="description" content="在浏览器里漫游深圳福田：飞过平安金融中心，走进市民中心，在真实街道间驾驶。" />
+  <title>深圳漫游 · Shenzhen Free Roam</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/index-BdgYq9VG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Def5XnCD.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="深圳三维漫游场景"></canvas>
+  <div id="hud">
+    <header id="brand" class="panel"><div class="brandmark">SZ<span>深</span></div><div><b>深圳漫游</b><span>SHENZHEN FREE ROAM</span><span id="area">福田中心区</span><span id="counts">正在构建城市</span></div></header>
+    <nav id="toolbar" class="panel" aria-label="漫游工具">
+      <button id="tour-button" disabled>自动巡游</button><button id="time-button" disabled aria-pressed="false">切换夜景</button><button id="search-button" disabled>搜索地点</button><button id="help-button" aria-expanded="false">操作说明</button><button id="mute-button" disabled aria-pressed="true">开启声音</button>
+    </nav>
+    <aside id="destinations" class="panel"><div class="eyebrow">EXPLORE FUTIAN</div><h2>从这里出发</h2><p>选择一处地标，换一个视角。</p><div id="landmark-list"></div><div class="scope-note">真实地图轮廓 · 地标为程序简模<br>地形展平 · 树木含程序补植</div></aside>
+    <div id="view-caption"><span class="eyebrow">A CITY, AT YOUR OWN PACE</span><h2 id="view-name">从街道到天际线</h2><p id="view-detail">飞行、步行、驾驶，自由探索深圳。</p></div>
+    <div id="mode-switch" class="panel" role="group" aria-label="移动模式"><button data-mode="fly" disabled aria-pressed="true">飞行</button><button data-mode="walk" disabled aria-pressed="false">步行</button><button data-mode="drive" disabled aria-pressed="false">驾驶</button></div>
+    <div id="status" class="panel"><div><i>模式</i><b id="s-mode">加载中</b></div><div><i>位置</i><b id="s-pos">—</b></div><div><i>高度</i><b id="s-alt">—</b></div><div><i>速度</i><b id="s-speed">—</b></div><div><i>附近</i><b id="s-place">—</b></div><div><i>帧率</i><b id="s-fps">—</b></div><div id="row-dest" hidden><i>目的地</i><b id="s-dest"></b></div></div>
+    <canvas id="minimap" aria-label="所在位置与导航小地图"></canvas>
+    <div id="help" class="panel" hidden><h2>在深圳，自由一点</h2><p><kbd>W A S D</kbd> 移动　<span id="mouse-hint">鼠标转向，也可按住画面拖动</span><br><kbd>Shift</kbd> 加速　<kbd>Space / E</kbd> 飞行上升　<kbd>Q / C</kbd> 下降<br><kbd>V</kbd> 飞行 / 步行　<kbd>C</kbd> 步行视角　<kbd>E</kbd> 附近上车 / 下车<br>开车：<kbd>W</kbd> 油门　<kbd>S</kbd> 刹车　<kbd>A D</kbd> 转向　<kbd>Space</kbd> 手刹<br><kbd>F</kbd> 地点搜索　<kbd>T</kbd> 白天 / 夜景　<kbd>G</kbd> 灯光秀<br><kbd>M</kbd> 静音　<kbd>H</kbd> 隐藏界面　<kbd>B</kbd> 镜头设计<br><kbd>Esc</kbd> 释放鼠标　移动或点击巡游按钮可停止自动巡游</p><button id="show-button" disabled>点亮深圳 · 灯光秀</button><p class="scope-note">手机可自动巡游、选地点，也可使用屏幕移动按键。</p></div>
+    <div id="touch-controls" aria-label="触屏移动"><button data-key="KeyW" aria-label="前进">前进</button><div><button data-key="KeyA" aria-label="向左">左移</button><button data-key="KeyS" aria-label="后退">后退</button><button data-key="KeyD" aria-label="向右">右移</button></div><div><button data-key="Space" aria-label="上升或跳跃">上升</button><button data-key="KeyQ" aria-label="下降">下降</button></div></div>
+    <div id="prompt" role="status" aria-live="polite"></div><div id="toast" role="status" aria-live="polite"></div>
+    <footer id="attribution"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a><span>改编自 <a href="https://github.com/huangserva/manhattan-free-roam" target="_blank" rel="noreferrer">huangserva / manhattan-free-roam</a></span></footer>
+  </div>
+  <section id="search" aria-label="搜索深圳地点"><label for="search-input">想去哪里？</label><input id="search-input" placeholder="平安金融中心、市民中心、莲花山…" autocomplete="off" spellcheck="false" /><ul id="search-results"></ul><p><kbd>↑ ↓</kbd> 选择　<kbd>Enter</kbd> 导航　<kbd>Esc</kbd> 取消</p><button id="close-search">关闭搜索</button></section>
+  <section id="overlay"><div class="intro"><span class="eyebrow">SHENZHEN · FUTIAN DISTRICT</span><h1 id="overlay-title">正在唤醒深圳</h1><p id="overlay-text" aria-live="polite">准备城市数据…</p><div class="intro-actions"><button id="start-button" disabled>开始漫游</button><button id="intro-tour" disabled>跟着镜头逛深圳</button></div><p class="intro-note">约 17 平方公里的福田，一座可以慢慢逛的城。</p></div></section>
+</body></html>

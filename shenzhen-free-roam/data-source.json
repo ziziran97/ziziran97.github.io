@@ -1,0 +1,18 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map",
+  "bbox": {
+    "south": 22.524,
+    "west": 114.039,
+    "north": 22.564,
+    "east": 114.076
+  },
+  "fetched_at_utc": "2026-11-27T10:36:54.302300+00:00",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "tile_count": 4,
+  "counts": {
+    "buildings": 2887,
+    "roads": 3809,
+    "nature": 773
+  }
+}
