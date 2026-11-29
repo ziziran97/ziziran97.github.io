@@ -1,0 +1,438 @@
+{
+  "sourceRunways": "https://ourairports.com/data/",
+  "sourceTerrain": "https://registry.opendata.aws/terrain-tiles/",
+  "terrainAttribution": "Mapzen Terrain Tiles; SRTM / NASA / USGS and regional contributors. See DATA-SOURCES.md.",
+  "accessed": "2026-11-29",
+  "airports": {
+    "shanghai": {
+      "lat": 31.1434,
+      "lon": 121.8052,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "16L",
+          "reciprocal": "34R",
+          "start": {
+            "x": 6.527666838562557,
+            "y": 11.671431315612967
+          },
+          "end": {
+            "x": 13.85117147528543,
+            "y": -11.010298954772775
+          },
+          "role": "both",
+          "lengthM": 3800
+        },
+        {
+          "label": "16R",
+          "reciprocal": "34L",
+          "start": {
+            "x": 4.047124945479004,
+            "y": 10.85397602386492
+          },
+          "end": {
+            "x": 11.193448018410193,
+            "y": -11.827754246520822
+          },
+          "role": "both",
+          "lengthM": 3800
+        },
+        {
+          "label": "17L",
+          "reciprocal": "35R",
+          "start": {
+            "x": -11.431274742681556,
+            "y": 12.454383624267752
+          },
+          "end": {
+            "x": -3.6898033400911268,
+            "y": -11.409737335967844
+          },
+          "role": "both",
+          "lengthM": 4000
+        },
+        {
+          "label": "17R",
+          "reciprocal": "35L",
+          "start": {
+            "x": -13.121314274232986,
+            "y": 7.9543984062196555
+          },
+          "end": {
+            "x": -6.570139530961039,
+            "y": -12.338663803863351
+          },
+          "role": "both",
+          "lengthM": 3400
+        }
+      ],
+      "terrain": "terrain/shanghai.webp",
+      "elevationMin": -82,
+      "elevationMax": 88
+    },
+    "london": {
+      "lat": 51.47,
+      "lon": -0.4543,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "09L",
+          "reciprocal": "27R",
+          "start": {
+            "x": -15.229228487974595,
+            "y": 5.211167500002933
+          },
+          "end": {
+            "x": 9.133029736961452,
+            "y": 5.344055749998644
+          },
+          "role": "both",
+          "lengthM": 3901
+        },
+        {
+          "label": "09R",
+          "reciprocal": "27L",
+          "start": {
+            "x": -14.088954144599398,
+            "y": -3.631815000000928
+          },
+          "end": {
+            "x": 8.777208666679789,
+            "y": -3.5086672500004
+          },
+          "role": "both",
+          "lengthM": 3658
+        }
+      ],
+      "terrain": "terrain/london.webp",
+      "elevationMin": 3,
+      "elevationMax": 113
+    },
+    "tokyo": {
+      "lat": 35.5523,
+      "lon": 139.7798,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "04",
+          "reciprocal": "22",
+          "start": {
+            "x": -10.486676385656413,
+            "y": -2.2855387500036954
+          },
+          "end": {
+            "x": -1.5204152419130186,
+            "y": 10.546874249997938
+          },
+          "role": "both",
+          "lengthM": 2500
+        },
+        {
+          "label": "05",
+          "reciprocal": "23",
+          "start": {
+            "x": 13.395050738962748,
+            "y": -19.687637750001404
+          },
+          "end": {
+            "x": 23.958144123003336,
+            "y": -8.141666499999761
+          },
+          "role": "both",
+          "lengthM": 2500
+        },
+        {
+          "label": "16L",
+          "reciprocal": "34R",
+          "start": {
+            "x": 3.822548074724191,
+            "y": 9.460112749998048
+          },
+          "end": {
+            "x": 14.341489415252848,
+            "y": -8.770624500003635
+          },
+          "role": "both",
+          "lengthM": 3360
+        },
+        {
+          "label": "16R",
+          "reciprocal": "34L",
+          "start": {
+            "x": -6.075434397445183,
+            "y": 5.347534499999748
+          },
+          "end": {
+            "x": 3.3221582482770997,
+            "y": -10.923275000001732
+          },
+          "role": "both",
+          "lengthM": 3000
+        }
+      ],
+      "terrain": "terrain/tokyo.webp",
+      "elevationMin": -1052,
+      "elevationMax": 1227
+    },
+    "hongkong": {
+      "lat": 22.308,
+      "lon": 113.9185,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "07C",
+          "reciprocal": "25C",
+          "start": {
+            "x": -14.480353837349949,
+            "y": 1.6698063697816128
+          },
+          "end": {
+            "x": 8.045815264776165,
+            "y": 9.462172397613644
+          },
+          "role": "departure",
+          "lengthM": 3800
+        },
+        {
+          "label": "07L",
+          "reciprocal": "25R",
+          "start": {
+            "x": -24.336169998261134,
+            "y": 9.096235499999711
+          },
+          "end": {
+            "x": -1.8937000670400377,
+            "y": 16.910899499999495
+          },
+          "role": "arrival",
+          "lengthM": 3800
+        },
+        {
+          "label": "07R",
+          "reciprocal": "25L",
+          "start": {
+            "x": -13.193463723396658,
+            "y": -8.20985000000064
+          },
+          "end": {
+            "x": 9.216822318163539,
+            "y": -0.3958817499991021
+          },
+          "role": "both",
+          "lengthM": 3800
+        }
+      ],
+      "terrain": "terrain/hongkong.webp",
+      "elevationMin": -385,
+      "elevationMax": 877
+    },
+    "shenzhen": {
+      "lat": 22.6393,
+      "lon": 113.8107,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "15",
+          "reciprocal": "33",
+          "start": {
+            "x": -4.943576267019967,
+            "y": 9.53169006958102
+          },
+          "end": {
+            "x": 4.688131234225664,
+            "y": -9.53120808944608
+          },
+          "role": "both",
+          "lengthM": 3400
+        },
+        {
+          "label": "16L",
+          "reciprocal": "34R",
+          "start": {
+            "x": -16.598675881826562,
+            "y": 10.54826575000184
+          },
+          "end": {
+            "x": -5.830630856395867,
+            "y": -10.72846499999922
+          },
+          "role": "both",
+          "lengthM": 3800
+        },
+        {
+          "label": "16R",
+          "reciprocal": "34L",
+          "start": {
+            "x": -22.06585551964591,
+            "y": 13.74523700000069
+          },
+          "end": {
+            "x": -11.866104360723208,
+            "y": -6.412727749999712
+          },
+          "role": "both",
+          "lengthM": 3600
+        }
+      ],
+      "terrain": "terrain/shenzhen.webp",
+      "elevationMin": -177,
+      "elevationMax": 557
+    },
+    "chengdu": {
+      "lat": 30.5785,
+      "lon": 103.9471,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "02L",
+          "reciprocal": "20R",
+          "start": {
+            "x": -4.260535805011152,
+            "y": -10.461845905302729
+          },
+          "end": {
+            "x": 4.134485271878591,
+            "y": 10.505351512910162
+          },
+          "role": "both",
+          "lengthM": 3600
+        },
+        {
+          "label": "02R",
+          "reciprocal": "20L",
+          "start": {
+            "x": -6.05196109741223,
+            "y": -41.04874041747924
+          },
+          "end": {
+            "x": 2.146551592811069,
+            "y": -20.10675671768066
+          },
+          "role": "both",
+          "lengthM": 3600
+        }
+      ],
+      "terrain": "terrain/chengdu.webp",
+      "elevationMin": 460,
+      "elevationMax": 590
+    },
+    "singapore": {
+      "lat": 1.3502,
+      "lon": 103.994,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "02C",
+          "reciprocal": "20C",
+          "start": {
+            "x": -6.259315855597174,
+            "y": -14.88905000000006
+          },
+          "end": {
+            "x": 3.478479674839003,
+            "y": 8.300297499999997
+          },
+          "role": "both",
+          "lengthM": 4000
+        },
+        {
+          "label": "02L",
+          "reciprocal": "20R",
+          "start": {
+            "x": -11.130995848102646,
+            "y": -0.8557725000000447
+          },
+          "end": {
+            "x": -1.3932003176763543,
+            "y": 22.410107499999896
+          },
+          "role": "both",
+          "lengthM": 4000
+        },
+        {
+          "label": "02R",
+          "reciprocal": "20L",
+          "start": {
+            "x": 4.173340941612681,
+            "y": -19.348807500000078
+          },
+          "end": {
+            "x": 13.911136472038972,
+            "y": 3.8127099999999507
+          },
+          "role": "both",
+          "lengthM": 4000
+        }
+      ],
+      "terrain": "terrain/singapore.webp",
+      "elevationMin": -261,
+      "elevationMax": 203
+    },
+    "losangeles": {
+      "lat": 33.9425,
+      "lon": -118.4081,
+      "metersPerUnit": 160,
+      "runways": [
+        {
+          "label": "6L",
+          "reciprocal": "24R",
+          "start": {
+            "x": -13.325655847687056,
+            "y": 4.605169250000415
+          },
+          "end": {
+            "x": 3.5474284593033296,
+            "y": 6.68754899999796
+          },
+          "role": "both",
+          "lengthM": 2721
+        },
+        {
+          "label": "6R",
+          "reciprocal": "24L",
+          "start": {
+            "x": -15.349294666157736,
+            "y": 3.005639999999916
+          },
+          "end": {
+            "x": 5.216093554627593,
+            "y": 5.545127500000177
+          },
+          "role": "both",
+          "lengthM": 3310
+        },
+        {
+          "label": "7L",
+          "reciprocal": "25R",
+          "start": {
+            "x": -8.074353517274359,
+            "y": -4.831288000002978
+          },
+          "end": {
+            "x": 16.33802635356725,
+            "y": -1.8221692500019575
+          },
+          "role": "both",
+          "lengthM": 3930
+        },
+        {
+          "label": "7R",
+          "reciprocal": "25L",
+          "start": {
+            "x": -6.33411648427486,
+            "y": -6.151125750002695
+          },
+          "end": {
+            "x": 14.66070336256189,
+            "y": -3.5685017500025835
+          },
+          "role": "both",
+          "lengthM": 3382
+        }
+      ],
+      "terrain": "terrain/losangeles.webp",
+      "elevationMin": -288,
+      "elevationMax": 326
+    }
+  }
+}

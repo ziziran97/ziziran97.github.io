@@ -1,0 +1,931 @@
+{
+  "clips": [
+    {
+      "id": "tower-approach-16R",
+      "text": "使用幺六右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-16R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30047440,
+      "seconds": 3.95,
+      "sha256": "0ddd02e761c76f3379e16400cb532a08adeed41a6bef366f7ee2813e6d16e669"
+    },
+    {
+      "id": "tower-approach-09R",
+      "text": "使用洞九右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-09R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 35080921,
+      "seconds": 3.98,
+      "sha256": "33cdec385ce1ad9ce421e8c277e3e0cd7ef215b77494ab48df4691d811c2e1f0"
+    },
+    {
+      "id": "tower-approach-6L",
+      "text": "使用六左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-6L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24633268,
+      "seconds": 3.8,
+      "sha256": "d81596566667b456447a9437f3c9e160a54d49fe4faec02236488002c445d249"
+    },
+    {
+      "id": "tower-takeoff-6L",
+      "text": "六左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-6L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 29398926,
+      "seconds": 4.16,
+      "sha256": "0cab45ab6e285d963d120e2e9206a665ac235518825e1c848207a53e036948c3"
+    },
+    {
+      "id": "tower-ready",
+      "text": "值班小空管，塔台准备就绪。各机组，保持无线电守听。",
+      "file": "audio/tower-ready.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24416249,
+      "seconds": 4.67,
+      "sha256": "cc8af8136e1f6079934772308a59766a23924d930b2c751786e49750c3cc9a2b"
+    },
+    {
+      "id": "tower-takeoff-16R",
+      "text": "幺六右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-16R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32079078,
+      "seconds": 4.36,
+      "sha256": "286e2eae409f86c7c33e83ab9cb992ed4f372edcef3623561632e4208e4223b5"
+    },
+    {
+      "id": "tower-goaround",
+      "text": "跑道暂时占用，取消落地许可，立即复飞。",
+      "file": "audio/tower-goaround.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 35410579,
+      "seconds": 3.59,
+      "sha256": "76188836e0bfe6e04b6d6499bb8dde3973c717c6a9ca9a36f979637b593e5d7d"
+    },
+    {
+      "id": "tower-separation",
+      "text": "注意空中间隔，请立即调整航向或者高度。",
+      "file": "audio/tower-separation.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 36018135,
+      "seconds": 3.72,
+      "sha256": "f292b90d5267e75b2aef7d348fcc41722bd35574cb8318311880e345853590ce"
+    },
+    {
+      "id": "tower-approach-05",
+      "text": "使用洞五跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-05.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27675857,
+      "seconds": 3.8,
+      "sha256": "906f9e7a5e34b18bc9a61e2f8261cbc2d72fe8bbe9b79643940c264080540a1f"
+    },
+    {
+      "id": "tower-approach-02C",
+      "text": "使用洞两中跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-02C.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 22905932,
+      "seconds": 3.95,
+      "sha256": "9cec5489f8919f8df32ef904530b7860ec65783094afdc4ac8c14452f8eca89a"
+    },
+    {
+      "id": "tower-approach-16L",
+      "text": "使用幺六左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-16L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30466331,
+      "seconds": 3.99,
+      "sha256": "93c39c6102cd73b7223b5a978087be766e608a2244ec1bbef9a3c63596131982"
+    },
+    {
+      "id": "tower-approach-15",
+      "text": "使用幺五跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-15.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27777285,
+      "seconds": 3.68,
+      "sha256": "bc1fcc645cebeee4bad91da5c283fa952308710563616483d81d3b014a8f5384"
+    },
+    {
+      "id": "tower-takeoff-07C",
+      "text": "洞拐中跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-07C.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33693514,
+      "seconds": 4.35,
+      "sha256": "3a3b1ac4fb88cd2791b7de62da3cb6d23665523970a304f8bc36cf71b35484a9"
+    },
+    {
+      "id": "tower-approach-17R",
+      "text": "使用幺拐右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-17R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33560330,
+      "seconds": 3.99,
+      "sha256": "3b0ca258894c30505df6dd08c514a0c5b30537d0f60b6c4e6d84aef2156c0464"
+    },
+    {
+      "id": "tower-takeoff-7R",
+      "text": "拐右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-7R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 21006662,
+      "seconds": 4.15,
+      "sha256": "2da7b3d95572ace9ab2cebbe5ffbbff872ddf9ebea70f0b6d7bc18bace32b91a"
+    },
+    {
+      "id": "tower-approach-02L",
+      "text": "使用洞两左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-02L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 26026332,
+      "seconds": 4.0,
+      "sha256": "1d1e3ad775c24dd05abdcd09487ff2558403ad5e4f7446fd05f5c795b7b4948e"
+    },
+    {
+      "id": "tower-takeoff-09R",
+      "text": "洞九右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-09R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24437265,
+      "seconds": 4.34,
+      "sha256": "430072a24f5e1928a98ced8a8a417b1940f8b26b46213b8c6805de92f0340651"
+    },
+    {
+      "id": "tower-approach-09L",
+      "text": "使用洞九左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-09L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 36165736,
+      "seconds": 4.0,
+      "sha256": "a6ad3d9e9a297561778226139d015da83edd590564ec878d35497f4d4bd02acf"
+    },
+    {
+      "id": "tower-takeoff-17R",
+      "text": "幺拐右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-17R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30861736,
+      "seconds": 4.36,
+      "sha256": "f8e07b87de37bbc760c8b377effc44f34761cfe4b7a45df21e988cddbc77fe46"
+    },
+    {
+      "id": "tower-departed",
+      "text": "已飞离管制空域，移交下一管制区，再见。",
+      "file": "audio/tower-departed.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24950908,
+      "seconds": 3.56,
+      "sha256": "26110ad4bf2c2f3d9601106e82a063435ce15f78165d551a028f6d76a8531747"
+    },
+    {
+      "id": "tower-takeoff-15",
+      "text": "幺五跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-15.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 35404290,
+      "seconds": 4.14,
+      "sha256": "6584b1fbb08e288997f1257e5b17d8b900a5ae01d799c4ebcf81506936378028"
+    },
+    {
+      "id": "tower-arrival",
+      "text": "进近航班注意，已进入管制空域，等待塔台指令。",
+      "file": "audio/tower-arrival.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 31256865,
+      "seconds": 4.19,
+      "sha256": "4964c549edcdaedaed30c8ff8382e58f4dfb72c6702247ed5a37f8894a84bf36"
+    },
+    {
+      "id": "tower-weather",
+      "text": "天气变化，雷雨区域请绕行。部分跑道暂时关闭。",
+      "file": "audio/tower-weather.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 36826556,
+      "seconds": 4.19,
+      "sha256": "d9217c0ffabb7f4a9435333084a5f1585e93a0e552f5622a406c86a5aefc5807"
+    },
+    {
+      "id": "tower-approach-7R",
+      "text": "使用拐右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-7R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33058064,
+      "seconds": 3.77,
+      "sha256": "26088996cdcbf51bcbf742f113dda9aed6273e1cb0e22274458cd4a6a7f22133"
+    },
+    {
+      "id": "tower-approach-02R",
+      "text": "使用洞两右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-02R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 25090422,
+      "seconds": 4.0,
+      "sha256": "a465c7d4d851bdee7a5d679f52b7b71e6cb6dda98ee710e627a5f35ff8c2c078"
+    },
+    {
+      "id": "tower-approach-7L",
+      "text": "使用拐左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-7L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27195766,
+      "seconds": 3.78,
+      "sha256": "d00e4a908829d1226ee9cbcb09439db691848b4dfada11fa2d7d4b0048bfb250"
+    },
+    {
+      "id": "tower-altitude",
+      "text": "高度指令已发布，请保持指定高度。",
+      "file": "audio/tower-altitude.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 22738397,
+      "seconds": 3.11,
+      "sha256": "574484cfed729ec0a83ea3becdbbb88447ead0fbda6cfe8afb7b0eecd2cab3e2"
+    },
+    {
+      "id": "tower-takeoff-05",
+      "text": "洞五跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-05.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 28177308,
+      "seconds": 4.13,
+      "sha256": "1d73c0eacb858da23702ecd3bb91181f97ddc3c3c0bd826e5455936b07d0694c"
+    },
+    {
+      "id": "tower-takeoff-07L",
+      "text": "洞拐左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-07L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 23257928,
+      "seconds": 4.34,
+      "sha256": "fe2ceab86736f57b09f809fb890a1403c84fa868e6812a285d19430f3c41d7b2"
+    },
+    {
+      "id": "tower-takeoff-09L",
+      "text": "洞九左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-09L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27801158,
+      "seconds": 4.33,
+      "sha256": "86354e654228d6803f1ae47294a1380ea7807b0917052db0fedb6d865117c5d8"
+    },
+    {
+      "id": "tower-approach-17L",
+      "text": "使用幺拐左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-17L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32304379,
+      "seconds": 4.0,
+      "sha256": "18dd458589895df6f2607334227541eefebb1d3e8ffd47f87c1e0bba98764186"
+    },
+    {
+      "id": "tower-emergency",
+      "text": "收到紧急情况，优先安排落地，其他航班注意避让。",
+      "file": "audio/tower-emergency.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 34937835,
+      "seconds": 4.39,
+      "sha256": "c951bccc2b1ab3c5dff1728701555930a142c1aca12297e1a730847f1fbd485f"
+    },
+    {
+      "id": "tower-milestone",
+      "text": "本阶段调度完成。你可以继续值班，接管下一批航班。",
+      "file": "audio/tower-milestone.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27311064,
+      "seconds": 4.59,
+      "sha256": "8e0ce5e78e7f54a3a1e330c75727a3adb2c20da1580391362e344fb27b8d8499"
+    },
+    {
+      "id": "tower-holding",
+      "text": "进入等待航线，保持当前高度，等待进一步指令。",
+      "file": "audio/tower-holding.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 25700538,
+      "seconds": 4.19,
+      "sha256": "17dd14dd4fe5c07e1cec4d6706b6415d3b90cc101c89d44d0b5b675a69b89eb7"
+    },
+    {
+      "id": "tower-approach-07R",
+      "text": "使用洞拐右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-07R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32007003,
+      "seconds": 3.98,
+      "sha256": "7517e53314a2c004a21c1b9489701062d95fb083334cdaf432e1987c3ca02f7f"
+    },
+    {
+      "id": "tower-approach-07C",
+      "text": "使用洞拐中跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-07C.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 26396863,
+      "seconds": 4.0,
+      "sha256": "3f302d6ce35830151852342f820d1cda4172795d64d9b633fde1d90b440c2cf3"
+    },
+    {
+      "id": "tower-route",
+      "text": "雷达引导已更新，按指定航线飞行。",
+      "file": "audio/tower-route.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27877502,
+      "seconds": 3.11,
+      "sha256": "ed84fdaa1f106ef20fda733eeb17a2f99b30429388e6e51f2c0893d8b0a61369"
+    },
+    {
+      "id": "tower-approach-04",
+      "text": "使用洞四跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-04.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 28495400,
+      "seconds": 3.79,
+      "sha256": "0b0be0316943e49a796f13bb2543ba67a50701a5dcc24411c5c727cab74dcbc5"
+    },
+    {
+      "id": "tower-approach-6R",
+      "text": "使用六右跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-6R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 20854419,
+      "seconds": 3.76,
+      "sha256": "601a79ceefb485493c42ba812e28f2dbe45e76008cc393762ca3b734c01f507a"
+    },
+    {
+      "id": "tower-takeoff-6R",
+      "text": "六右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-6R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 35806366,
+      "seconds": 4.09,
+      "sha256": "abd3bfd8495148e38eb1caeba4417e8cbff7dd2426efa019b35287a2be1201c6"
+    },
+    {
+      "id": "tower-continue",
+      "text": "值班继续，保持指挥，祝各航班一路平安。",
+      "file": "audio/tower-continue.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 36239779,
+      "seconds": 3.59,
+      "sha256": "6ac76fd03081395a0cd3f36e6afacefd4dbb547f48bd11512aa5d095e572f9bd"
+    },
+    {
+      "id": "tower-takeoff-7L",
+      "text": "拐左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-7L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32567440,
+      "seconds": 4.17,
+      "sha256": "f56c2be3fe2915b4baff07a2e3f4f79f34f7b91106bdf33ec370fd2cad04f607"
+    },
+    {
+      "id": "tower-takeoff-02L",
+      "text": "洞两左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-02L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 26699443,
+      "seconds": 4.33,
+      "sha256": "147617c95fa80467cb037c09c0c3122e6d0b84bcb1bbab12e37e83c554e03b8f"
+    },
+    {
+      "id": "tower-takeoff-02R",
+      "text": "洞两右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-02R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33932462,
+      "seconds": 4.35,
+      "sha256": "c8399bbc12a303e4b03b4d4f60049947bbb90a0c494774f07a02035a4b279909"
+    },
+    {
+      "id": "tower-takeoff-04",
+      "text": "洞四跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-04.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30177872,
+      "seconds": 4.14,
+      "sha256": "d6f342d7bea10cac0e74ed1d4a8cb19eeed0ba55f8d00e89af77ba425b05104f"
+    },
+    {
+      "id": "tower-approach-07L",
+      "text": "使用洞拐左跑道，按进近引导建立，允许落地。",
+      "file": "audio/tower-approach-07L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 23919691,
+      "seconds": 3.99,
+      "sha256": "4bda3d337a5de017e04938b85f3584897581fa6f37a2a336505120fce99d5dce"
+    },
+    {
+      "id": "tower-takeoff-07R",
+      "text": "洞拐右跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-07R.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 28405906,
+      "seconds": 4.35,
+      "sha256": "cf4361caf82f6385d2088cd5b1fb4387a488c43dce191bef6e13df4b15ef4531"
+    },
+    {
+      "id": "tower-landed",
+      "text": "着陆完成，脱离跑道。欢迎抵达。",
+      "file": "audio/tower-landed.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33740199,
+      "seconds": 2.75,
+      "sha256": "8d9a6f92ac61766ed008324e9ffb93f5c1f3e9d7dd83d269b8bae7eac44163f5"
+    },
+    {
+      "id": "tower-takeoff-17L",
+      "text": "幺拐左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-17L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33085444,
+      "seconds": 4.36,
+      "sha256": "832527eb5fb9768c144d863c69b255f1fa3e95802f33c6da61c414c2dbcb675a"
+    },
+    {
+      "id": "tower-takeoff-02C",
+      "text": "洞两中跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-02C.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 28610725,
+      "seconds": 4.34,
+      "sha256": "3c99573562d9affe4ad1de9313357f8c6c1f89ad678245f7277b6dd136cd55fe"
+    },
+    {
+      "id": "tower-takeoff-16L",
+      "text": "幺六左跑道，允许起飞。起飞后按指定离场点离场。",
+      "file": "audio/tower-takeoff-16L.mp3",
+      "profile": "tower",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24225063,
+      "seconds": 4.34,
+      "sha256": "bda768ccfca4e5f5081b45462e59ca9bd63c662c6198de5610b815997f8f359e"
+    },
+    {
+      "id": "m1-landed",
+      "text": "已脱离跑道，谢谢指挥。",
+      "file": "audio/m1-landed.mp3",
+      "profile": "m1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32935723,
+      "seconds": 2.16,
+      "sha256": "29cafac362578f5964ae399efc8365af33ffe9cbae7551f2da3f05b9f5c08bc4"
+    },
+    {
+      "id": "m1-priority",
+      "text": "报告塔台，本机需要优先落地，请求协助。",
+      "file": "audio/m1-priority.mp3",
+      "profile": "m1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 21806249,
+      "seconds": 3.57,
+      "sha256": "3aa97ef48755442afab3df92c9cb5184c5051be2c13e15bf1cab05304505c5a7"
+    },
+    {
+      "id": "m1-readback",
+      "text": "收到，按指定跑道建立进近。",
+      "file": "audio/m1-readback.mp3",
+      "profile": "m1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 29702365,
+      "seconds": 2.51,
+      "sha256": "5e3b489accea99f15da38aadc4bed9de3f76939fdc3b3ad9d882366e06d491ae"
+    },
+    {
+      "id": "m1-ready",
+      "text": "塔台你好，机组准备完毕，请求起飞。",
+      "file": "audio/m1-ready.mp3",
+      "profile": "m1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 26952314,
+      "seconds": 3.2,
+      "sha256": "20f49b6586d6c08c7fdfa157cc7956813c8c2c347cb3df55744551bc304d95d5"
+    },
+    {
+      "id": "m1-goaround",
+      "text": "收到，立即复飞，保持高度。",
+      "file": "audio/m1-goaround.mp3",
+      "profile": "m1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 34549108,
+      "seconds": 2.28,
+      "sha256": "5ede73d43832c4219c75877b73334947bdabb8441d14190de7407014b6fde13c"
+    },
+    {
+      "id": "m1-airborne",
+      "text": "已离地，按指定方向离场。",
+      "file": "audio/m1-airborne.mp3",
+      "profile": "m1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 29369764,
+      "seconds": 2.36,
+      "sha256": "687f177ceae3b53a6f8f5764e9ed2616df4e3d7efd933192f9e4726ad50a8709"
+    },
+    {
+      "id": "m2-landed",
+      "text": "已脱离跑道，谢谢指挥。",
+      "file": "audio/m2-landed.mp3",
+      "profile": "m2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 35946417,
+      "seconds": 2.16,
+      "sha256": "49dad8fcc59740ef272c2d8d5c68361075999b755d62d7ca00829fc0abd15301"
+    },
+    {
+      "id": "m2-priority",
+      "text": "报告塔台，本机需要优先落地，请求协助。",
+      "file": "audio/m2-priority.mp3",
+      "profile": "m2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 36667487,
+      "seconds": 3.6,
+      "sha256": "5de848a376606496a3ce3080e01f9a51d49180daf3f35214da130abde2e824de"
+    },
+    {
+      "id": "m2-readback",
+      "text": "收到，按指定跑道建立进近。",
+      "file": "audio/m2-readback.mp3",
+      "profile": "m2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 31159643,
+      "seconds": 2.55,
+      "sha256": "871f5c94725024b6baeb2ea900fe82a00f9439138da6a0b21a016793b4c3822e"
+    },
+    {
+      "id": "m2-ready",
+      "text": "塔台你好，机组准备完毕，请求起飞。",
+      "file": "audio/m2-ready.mp3",
+      "profile": "m2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33236176,
+      "seconds": 3.18,
+      "sha256": "65599ff335516e0641bd0fcdd2c9e5771db88f3302f72102f3ddaba26bf46ab7"
+    },
+    {
+      "id": "m2-goaround",
+      "text": "收到，立即复飞，保持高度。",
+      "file": "audio/m2-goaround.mp3",
+      "profile": "m2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 22788191,
+      "seconds": 2.36,
+      "sha256": "fe8803bee33a176b50f2024f7eb868245757403304156f754e0abf890eab6f31"
+    },
+    {
+      "id": "m2-airborne",
+      "text": "已离地，按指定方向离场。",
+      "file": "audio/m2-airborne.mp3",
+      "profile": "m2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 31261687,
+      "seconds": 2.31,
+      "sha256": "0a1cc0b882de96fb7749e69d340e8c5455ca288a64643c7077b78958fa4d6145"
+    },
+    {
+      "id": "f1-landed",
+      "text": "已脱离跑道，谢谢指挥。",
+      "file": "audio/f1-landed.mp3",
+      "profile": "f1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 35923369,
+      "seconds": 2.24,
+      "sha256": "0b229f36d33d3d4c888f8daeb45a5d6d295e5fb5216eb97e3dd3e3d70fb766cd"
+    },
+    {
+      "id": "f1-priority",
+      "text": "报告塔台，本机需要优先落地，请求协助。",
+      "file": "audio/f1-priority.mp3",
+      "profile": "f1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 33680431,
+      "seconds": 3.78,
+      "sha256": "8bcbab59088dd828c973caaa5604e9df73c26d73825d287a14db7b463b9945d1"
+    },
+    {
+      "id": "f1-readback",
+      "text": "收到，按指定跑道建立进近。",
+      "file": "audio/f1-readback.mp3",
+      "profile": "f1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 21736047,
+      "seconds": 2.61,
+      "sha256": "1c2a0592158c6db6c580f9090d58c442440d04a89d0c23c9b271384aa15ca36b"
+    },
+    {
+      "id": "f1-ready",
+      "text": "塔台你好，机组准备完毕，请求起飞。",
+      "file": "audio/f1-ready.mp3",
+      "profile": "f1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 20649802,
+      "seconds": 3.36,
+      "sha256": "66c0f5e8810dea4d3631bc88012c38f2841a819f975db38a02414b7ce260f8e5"
+    },
+    {
+      "id": "f1-goaround",
+      "text": "收到，立即复飞，保持高度。",
+      "file": "audio/f1-goaround.mp3",
+      "profile": "f1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27676325,
+      "seconds": 2.35,
+      "sha256": "cedfc79405be4743534ae7c69a536b2325ed5b14ad9f69fb29ef39481bd51617"
+    },
+    {
+      "id": "f1-airborne",
+      "text": "已离地，按指定方向离场。",
+      "file": "audio/f1-airborne.mp3",
+      "profile": "f1",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30958338,
+      "seconds": 2.41,
+      "sha256": "296a80601af3cd14e5b49e3b6a0a53172ba0c9ec6699885f62897e0fa817d014"
+    },
+    {
+      "id": "f2-landed",
+      "text": "已脱离跑道，谢谢指挥。",
+      "file": "audio/f2-landed.mp3",
+      "profile": "f2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24349246,
+      "seconds": 2.14,
+      "sha256": "9b63a2dc756737226622c35fa3ba14619f753e26fb611d18ac8664b646d61d2e"
+    },
+    {
+      "id": "f2-priority",
+      "text": "报告塔台，本机需要优先落地，请求协助。",
+      "file": "audio/f2-priority.mp3",
+      "profile": "f2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 31244160,
+      "seconds": 3.54,
+      "sha256": "899206e3d1a124e451f385e445985e07ecf9b0302f234afbd6e4862735b6ce31"
+    },
+    {
+      "id": "f2-readback",
+      "text": "收到，按指定跑道建立进近。",
+      "file": "audio/f2-readback.mp3",
+      "profile": "f2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24098465,
+      "seconds": 2.48,
+      "sha256": "e74bcc7f938e5f2f8f621e7d6e7c596b36abdb91400244f49e127e65a5f5855d"
+    },
+    {
+      "id": "f2-ready",
+      "text": "塔台你好，机组准备完毕，请求起飞。",
+      "file": "audio/f2-ready.mp3",
+      "profile": "f2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 23588475,
+      "seconds": 3.15,
+      "sha256": "021a2408f029573db2f6f9350f262d7348b7fa04329295bcb261e4cfe9feb135"
+    },
+    {
+      "id": "f2-goaround",
+      "text": "收到，立即复飞，保持高度。",
+      "file": "audio/f2-goaround.mp3",
+      "profile": "f2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 26482275,
+      "seconds": 2.35,
+      "sha256": "ae1f19b94fc920c2e358eb833a74c94e9d5bb45b9e7d2be690108c029de5aca4"
+    },
+    {
+      "id": "f2-airborne",
+      "text": "已离地，按指定方向离场。",
+      "file": "audio/f2-airborne.mp3",
+      "profile": "f2",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 24564719,
+      "seconds": 2.31,
+      "sha256": "be916dba16db7211ee8424c333850bb9af9f28cd17fa6be60eec3270e8469c5c"
+    },
+    {
+      "id": "f3-landed",
+      "text": "已脱离跑道，谢谢指挥。",
+      "file": "audio/f3-landed.mp3",
+      "profile": "f3",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32452502,
+      "seconds": 2.14,
+      "sha256": "7fed142cc15e91d8f051bad64ebb82dc0c9bed09809541274cdf2ca6e14870b1"
+    },
+    {
+      "id": "f3-priority",
+      "text": "报告塔台，本机需要优先落地，请求协助。",
+      "file": "audio/f3-priority.mp3",
+      "profile": "f3",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 23756799,
+      "seconds": 3.59,
+      "sha256": "7702130146cc7e1b2e8147eb83dc3e73c4a9846673905bea0630c29da423529f"
+    },
+    {
+      "id": "f3-readback",
+      "text": "收到，按指定跑道建立进近。",
+      "file": "audio/f3-readback.mp3",
+      "profile": "f3",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 32944507,
+      "seconds": 2.51,
+      "sha256": "2060ae5f9d0f2b2f4f0b3b0181d0c9f53faebfdf3fc642c300e399273cc74d49"
+    },
+    {
+      "id": "f3-ready",
+      "text": "塔台你好，机组准备完毕，请求起飞。",
+      "file": "audio/f3-ready.mp3",
+      "profile": "f3",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 36870282,
+      "seconds": 3.19,
+      "sha256": "134ba39f88047c3230c9879f6ca863ef382358a9714bd811fff788dc613d6582"
+    },
+    {
+      "id": "f3-goaround",
+      "text": "收到，立即复飞，保持高度。",
+      "file": "audio/f3-goaround.mp3",
+      "profile": "f3",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27789579,
+      "seconds": 2.36,
+      "sha256": "7d48bf0cac2472ee5917c0ac2da03a70d6ef23bd3d742cd96805c180a154f8b4"
+    },
+    {
+      "id": "f3-airborne",
+      "text": "已离地，按指定方向离场。",
+      "file": "audio/f3-airborne.mp3",
+      "profile": "f3",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 27243510,
+      "seconds": 2.36,
+      "sha256": "d3769b735bc73426eaa8bc906b767d63e964dc267e05a1017b47e359ea9e463a"
+    },
+    {
+      "id": "f4-landed",
+      "text": "已脱离跑道，谢谢指挥。",
+      "file": "audio/f4-landed.mp3",
+      "profile": "f4",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30931876,
+      "seconds": 2.22,
+      "sha256": "ac9305f7adb57f9e6cb7d8366faef3233cf88e8037752d91c6d955091afc32fa"
+    },
+    {
+      "id": "f4-priority",
+      "text": "报告塔台，本机需要优先落地，请求协助。",
+      "file": "audio/f4-priority.mp3",
+      "profile": "f4",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 23804499,
+      "seconds": 3.75,
+      "sha256": "c930b906fbd4a1f5763b42593873e55a70359737b772065e31eccc800368c7f4"
+    },
+    {
+      "id": "f4-readback",
+      "text": "收到，按指定跑道建立进近。",
+      "file": "audio/f4-readback.mp3",
+      "profile": "f4",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 31946096,
+      "seconds": 2.53,
+      "sha256": "e6dd1b4097ff0a1e95abc5646a9ac4cadbe39a2af484c150f51d2ff88b9ef269"
+    },
+    {
+      "id": "f4-ready",
+      "text": "塔台你好，机组准备完毕，请求起飞。",
+      "file": "audio/f4-ready.mp3",
+      "profile": "f4",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 30995340,
+      "seconds": 3.27,
+      "sha256": "0eb8e5072c9406ccbba12089a8592fc4467794a69440f40ad992e3f2ed9265be"
+    },
+    {
+      "id": "f4-goaround",
+      "text": "收到，立即复飞，保持高度。",
+      "file": "audio/f4-goaround.mp3",
+      "profile": "f4",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 23783055,
+      "seconds": 2.41,
+      "sha256": "6be3ac6ab5cee87c3236400926a628630974be0e98d403a68dab3c0f571b4ed0"
+    },
+    {
+      "id": "f4-airborne",
+      "text": "已离地，按指定方向离场。",
+      "file": "audio/f4-airborne.mp3",
+      "profile": "f4",
+      "generator": "OmniVoice 0.2.1",
+      "seed": 21872058,
+      "seconds": 2.44,
+      "sha256": "581b403a162b63b857674bc47ce61c0a4f6dafccef5acc630dbf5ed4d92daaa7"
+    }
+  ],
+  "generator": "OmniVoice 0.2.1, local RTX 4090, original voice design + stable synthetic references; FFmpeg radio filter",
+  "generated": "2026-11-29",
+  "profiles": [
+    {
+      "id": "tower",
+      "name": "沉稳男声塔台",
+      "gender": "male",
+      "instruct": "male, middle-aged, low pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    },
+    {
+      "id": "m1",
+      "name": "沉稳男机长",
+      "gender": "male",
+      "instruct": "male, elderly, low pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    },
+    {
+      "id": "m2",
+      "name": "清晰男机长",
+      "gender": "male",
+      "instruct": "male, young adult, moderate pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    },
+    {
+      "id": "f1",
+      "name": "温和女机长",
+      "gender": "female",
+      "instruct": "female, middle-aged, moderate pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    },
+    {
+      "id": "f2",
+      "name": "利落女机长",
+      "gender": "female",
+      "instruct": "female, young adult, low pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    },
+    {
+      "id": "f3",
+      "name": "明亮女机长",
+      "gender": "female",
+      "instruct": "female, young adult, high pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    },
+    {
+      "id": "f4",
+      "name": "平静女机长",
+      "gender": "female",
+      "instruct": "female, elderly, low pitch",
+      "reference": "original OmniVoice synthetic voice, no human recording"
+    }
+  ],
+  "baseVoices": 7,
+  "model": "k2-fsa/OmniVoice",
+  "revision": "3fc979d1cd72492cd679c5ac2611e0d7ac047ba1",
+  "num_step": 64
+}
